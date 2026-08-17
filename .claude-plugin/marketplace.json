@@ -1,0 +1,16 @@
+{
+  "name": "crazy-stupid-corp",
+  "owner": {
+    "name": "Crazy Stupid Corp",
+    "email": "josh@crazystupid.money"
+  },
+  "metadata": {
+    "description": "Internal Claude plugins for Crazy Stupid Corp."
+  },
+  "plugins": [
+    {
+      "source": "./plugins/slack-csm",
+      "category": "communication"
+    }
+  ]
+}

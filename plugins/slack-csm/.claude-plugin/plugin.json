@@ -1,0 +1,11 @@
+{
+  "name": "slack-csm",
+  "displayName": "Slack for Crazy Stupid Money",
+  "version": "0.1.0",
+  "description": "Crazy Stupid Money's customization of the Slack plugin: channel digests, shoot recaps, post-drop announcements, and partner pipeline updates written in the CSM voice.",
+  "author": {
+    "name": "Crazy Stupid Corp",
+    "email": "josh@crazystupid.money"
+  },
+  "keywords": ["slack", "production", "csm", "partnerships", "content"]
+}
