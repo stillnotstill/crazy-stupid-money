@@ -316,6 +316,12 @@
       display: block;
     }
 
+    /* IMDb mark is a wide rectangle, so it needs more width to read at the same visual weight */
+    .social-row a[title="IMDb"] svg {
+      width: 30px;
+      height: 30px;
+    }
+
     /* FOOTER */
     footer {
       padding: 40px 32px 32px;
@@ -339,7 +345,16 @@
       letter-spacing: 0.22em;
       text-transform: uppercase;
       color: var(--fg-mute);
+      line-height: 1.9;
     }
+
+    footer .copy a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    footer .copy a:hover { color: var(--fg-soft); }
 
     /* WATCH / EPISODES */
     .episodes {
@@ -590,6 +605,9 @@
         <a href="https://www.linkedin.com/company/crazy-stupid-money" target="_blank" rel="noopener" aria-label="LinkedIn Crazy Stupid Money" title="LinkedIn">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>
         </a>
+        <a href="https://www.imdb.com/title/tt44934571/" target="_blank" rel="noopener" aria-label="IMDb Crazy Stupid Money" title="IMDb">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 5.5h21A1.5 1.5 0 0124 7v10a1.5 1.5 0 01-1.5 1.5h-21A1.5 1.5 0 010 17V7a1.5 1.5 0 011.5-1.5zM3.2 8.3v7.4h1.9V8.3H3.2zm3.1 0v7.4h1.7v-4.6l.7 4.6h1.2l.7-4.7v4.7h1.7V8.3h-2.5l-.5 3.4-.5-3.4H6.3zm7.2 0v7.4h2.4c1.2 0 1.8-.5 1.8-1.8V10c0-1.2-.6-1.7-1.8-1.7h-2.4zm1.9 1.3c.4 0 .5.1.5.6v3.6c0 .5-.1.6-.5.6V9.6zm4 .1v6h1.5l.1-.5c.3.4.6.6 1.1.6.7 0 1-.4 1-1.2v-3.2c0-.8-.3-1.2-1-1.2-.4 0-.8.2-1 .5V9.7h-1.7zm2 1.6c.2 0 .3.1.3.4v2.4c0 .3-.1.4-.3.4s-.3-.1-.3-.4v-2.4c0-.3.1-.4.3-.4z"/></svg>
+        </a>
       </div><!-- social-row -->
     </div>
   </section>
@@ -689,6 +707,7 @@
 
   <footer>
     <p class="mark">Crazy Stupid Money</p>
+    <p class="copy">Produced by NFA Media LLC · 8549 Wilshire Blvd #2036, Beverly Hills, CA 90211 · <a href="mailto:letters@crazystupid.money">letters@crazystupid.money</a></p>
     <p class="copy">&copy; <span id="year"></span> Crazy Stupid Corp · All rights reserved</p>
     <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
   </footer>
